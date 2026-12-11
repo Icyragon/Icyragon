@@ -1,16 +1,31 @@
-## Hi there 👋
+# Introduction
+I'm a young programmer from Malaysia. I love to learn more about coding and "*computer stuff*" for my own entertainment and also maybe use it to find a ~~job~~(programming these days...) in the future. Well, the other thing is that I'm currently a probationary IT brigadier in my school, so learning concepts like these are definitely essential for me to be passed as a IT senior. Oh well. Guess I gotta work harder.
 
-<!--
-**Icyragon/Icyragon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+So far I've been learning code in **Boot.dev** after a particular **ElementX** video and I would say the journey has been really fun so far! At least because I haven't gotten to the tough parts yet... 🥀🥀🥀
 
-Here are some ideas to get you started:
+## Facts about Myself
+Pronouns: **he/him**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Favourite programming language: **Python**
+
+Favourite programming paradigm: **Object-Oriented Programming**
+
+Favourite pet: **Cat** (don't own one tho)
+
+## My Social Accounts
+- **Chess.com** - [IcyragonTheChampion](https://www.chess.com/member/icyragonthechampion)
+- **Discord** - [Icyragon](https://discord.com/users/979735962970112060)
+- **Boot.dev** - [Icyragon](https://www.boot.dev/u/icyragonthefrosty)
+- **YouTube** - [Icyragon](https://www.youtube.com/@IcyragonYT)
+- **Spotify** - [Icyragon](https://open.spotify.com/user/31g2xh4pkkp3ckihjx7qshqymmra)
+
+## Boot.dev Certificates
+### Courses
+- **Learn Python for Beginners**
+
+[![Boot.dev Introduction to Python Course certificate](https://api.boot.dev/v1/static/certificate/c5879989-e1ce-472f-afc0-c7087f3f67e7)](https://www.boot.dev/certificates/c5879989-e1ce-472f-afc0-c7087f3f67e7)
+
+### Guided Projects
+- **Build a BookBot**
+
+[![Boot.dev Build a BookBot in Python certificate](https://api.boot.dev/v1/static/certificate/59d08e52-caef-4b2b-ba20-627bd54e3a3d)](https://www.boot.dev/certificates/59d08e52-caef-4b2b-ba20-627bd54e3a3d)
