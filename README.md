@@ -25,6 +25,10 @@ Favourite pet: **Cat** (don't own one tho)
 
 [![Boot.dev Introduction to Python Course certificate](https://api.boot.dev/v1/static/certificate/c5879989-e1ce-472f-afc0-c7087f3f67e7)](https://www.boot.dev/certificates/c5879989-e1ce-472f-afc0-c7087f3f67e7)
 
+- **Learn Linux**
+
+[![Boot.dev Learn Linux certificate](https://api.boot.dev/v1/static/certificate/86a65e53-d50d-4f81-810c-f30e482a19dd)](https://www.boot.dev/certificates/86a65e53-d50d-4f81-810c-f30e482a19dd)
+
 ### Guided Projects
 - **Build a BookBot**
 
