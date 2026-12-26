@@ -33,6 +33,10 @@ Favourite pet: **Cat** (don't own one tho)
 
 [![Boot.dev Learn Git certificate](https://api.boot.dev/v1/static/certificate/b74d2f85-1490-4809-9a50-b44dd7be44de)](https://www.boot.dev/certificates/b74d2f85-1490-4809-9a50-b44dd7be44de)
 
+- **Learn Object Oriented Programming in Python**
+
+[![Boot.dev Learn Object Oriented Programming in Python certificate](https://api.boot.dev/v1/static/certificate/b9743b4e-9371-437a-8132-8ffeca203d49)](https://www.boot.dev/certificates/b9743b4e-9371-437a-8132-8ffeca203d49)
+
 ### Guided Projects
 - **Build a BookBot**
 
